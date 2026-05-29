@@ -1,0 +1,29 @@
+{
+  "monitoring": {
+    "send_time": "07:00",
+    "run_on_start": true
+  },
+  "alerts": {
+    "email_recipients": ["your-email@example.com"],
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "email_username": "your-gmail@gmail.com",
+    "email_password": "your-app-password-here"
+  },
+  "filters": {
+    "min_bid_value": 0,
+    "excluded_keywords": ["scrap", "disposal only", "maintenance only", "repair only"],
+    "priority_keywords": ["new", "purchase", "supply", "procurement", "acquisition"],
+    "target_regions": ["india", "bangladesh", "nepal", "africa"],
+    "equipment_types": [
+      "Garbage Tippers",
+      "Refuse Compactors",
+      "Waste Collection Trucks",
+      "Recycling Vehicles",
+      "Street Sweepers"
+    ]
+  },
+  "storage": {
+    "database_file": "bid_monitoring.db"
+  }
+}

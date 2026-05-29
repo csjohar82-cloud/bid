@@ -1,0 +1,14 @@
+services:
+  - type: worker
+    name: waste-bid-finder
+    runtime: docker
+    plan: free
+    envVars:
+      - key: EMAIL_USERNAME
+        sync: false
+      - key: EMAIL_PASSWORD
+        sync: false
+      - key: EMAIL_RECIPIENTS
+        sync: false
+      - key: SEND_TIME
+        value: "07:00"
